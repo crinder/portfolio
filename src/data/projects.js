@@ -2,6 +2,7 @@ import joyeria from '@/img/joyeria.png';
 import space from '@/img/space-game.png';
 import creative from '@/img/creative-za.png';
 import rousse_queen from '@/img/rousse-queen.png';
+import desklabImg from '@/img/rousse-queen.png';
 
 export const data = {
     projects: [
