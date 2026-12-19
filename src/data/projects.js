@@ -23,7 +23,7 @@ export const data = {
             gradient: "from-emerald-500/20 to-teal-500/20",
             tech: ["Next.js", "Bun", "Gemini API", "Zod", "Tailwind CSS", "Docker"],
             metrics: { principal: "OCR & JSON Estructurado", secundaria: "Validación Zod", extra: "CI/CD Docker" },
-            url: "https://docucheck.crissdev9.com", // ajusta si usas otro subdominio
+            url: "https://docucheck.crissdev9.com",
             color: "emerald-500"
         }
     ]
